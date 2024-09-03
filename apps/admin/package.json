@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "concurrently \"npm run dev:next\" \"npm run dev:json\"",
-    "dev:next": "next dev -p 3002",
-    "dev:json": "json-server --watch ../common/database/db.json --port 3004",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && concurrently \"npm run dev:next\" \"npm run dev:json\"",
+    "dev:next": "node init && next dev -p 3002",
+    "dev:json": "node init && json-server --watch ../common/database/db.json --port 3004",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
